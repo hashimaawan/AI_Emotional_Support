@@ -377,7 +377,6 @@ pip install --force-reinstall -r requirements.txt
 | Voice Transcription | ~2-3s | 80-95% |
 | Llama Response | ~2-5s | N/A (generative) |
 
-*Tested on: M1 Mac / RTX 3060 GPU*
 
 ---
 
